@@ -2,7 +2,7 @@
 
 CollegeCompare is an INST377 web application for comparing the costs and outcomes of U.S. colleges. It is designed for prospective students, families and counselors. Search schools by name, location, institution type, enrollment and degree; compare up to four schools; save a shortlist for later. The comparison includes net price, median debt, completion rate and earnings 10 years after entry.
 
-**Project team:** Manasa Chekuri and Siva Gotike (as listed in the proposal).
+**Project team:** Manasa Chekuri and Siva Gotike (mentioned that in the proposal).
 
 ## Target browsers
 
